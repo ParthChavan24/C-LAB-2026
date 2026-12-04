@@ -6,11 +6,11 @@ int main()
     printf("Enter the size of array : ");
     scanf("%d", &n);
 
-    printf("Enter the array elements : ");
+    printf("Enter the array elements :/n ");
     
     for(i=0;i<n;i++)
     {
-        printf("Enter the a[i] element",i);
+        printf("Enter the a[%d] element:/n",i);
         scanf("%d", &a[i]);
     }
 
