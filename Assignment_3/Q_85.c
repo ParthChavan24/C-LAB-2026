@@ -15,6 +15,6 @@ int main(){
         }
     }
     printf("Modified string:");
-    puts(str)
+    puts(str);
     return 0;
 }
