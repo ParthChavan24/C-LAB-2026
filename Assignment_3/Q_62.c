@@ -29,8 +29,7 @@ int armstrong(int n)
 }
 
 int main()
-{   while(1)
-    {
+{   
 	int n;
 	printf("Enter a number:");
 	scanf("%d",&n);
@@ -51,5 +50,4 @@ int main()
 		printf("%d is not a Armstrong Number.",n);
 	}
 	printf("\n\n");
-}
 }
