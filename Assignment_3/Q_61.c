@@ -19,8 +19,7 @@ int palindrome(int n)
 }
 
 int main()
-{   while(1)
-    {
+{   
 	int n;
 	printf("Enter a number:");
 	scanf("%d",&n);
@@ -41,5 +40,4 @@ int main()
 		printf("%d is not a Palindrome.",n);
 	}
 	printf("\n\n");
-}
 }
